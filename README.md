@@ -1,10 +1,13 @@
-- 👋 Hi, I’m @ryash072007
-- 👀 I’m interested in Python, AI, and Godot
-- 🌱 I’m currently learning ... PPO algo and ~~Studying for Exams SMH~~ joining NTU for CS in 2025.
-- 💞️ I’m looking to collaborate on ... Anything Godot or AI related
-- 📫 How to reach me ... Create an issue at https://github.com/ryash072007/ryash072007/issues
+<a href="https://ryash.dev"><picture><source media="(max-width: 600px)" srcset="portrait-phone.svg"><img src="portrait.svg" width="100%" alt="Line drawing of Yash Raj, deep in thought, signed Yash Raj"></picture></a>
 
-<!---
-ryash072007/ryash072007 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+CS at NTU Singapore. Stuff I've got computers to do, solo and with good teams:
+
+- [learn to play games](https://github.com/ryash072007/Godot-AI-Kit), with neural networks written from scratch inside a game engine
+- [move a satellite out of the way](https://github.com/ryash072007/Datathon2-OrbitGuard) without hitting the next one
+- [read RNA](https://github.com/CerviNet-NTU/CerviNet-BioHackathon-NTU-2025) and look for cancer in it
+- [ignore "ignore all previous instructions"](https://github.com/AI-Ascent/AI-Ascent-Backend)
+- [make a stickman dance](https://github.com/HackOSS-Stickmanify)
+
+I like getting ideas to run, then seeing how they break.
+
+[ryash.dev](https://ryash.dev) · [LinkedIn](https://www.linkedin.com/in/ryash072007/) · yash020@e.ntu.edu.sg
