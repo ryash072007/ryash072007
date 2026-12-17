@@ -1,6 +1,6 @@
 <a href="https://ryash.dev"><picture><source media="(max-width: 600px)" srcset="portrait-phone.svg"><img src="portrait.svg" width="100%" alt="Line drawing of Yash Raj, deep in thought, signed Yash Raj"></picture></a>
 
-CS at NTU Singapore. Stuff I've got computers to do, solo and with good teams:
+CS at NTU Singapore. Stuff I've got computers to do:
 
 - [learn to play games](https://github.com/ryash072007/Godot-AI-Kit), with neural networks written from scratch inside a game engine
 - [move a satellite out of the way](https://github.com/ryash072007/Datathon2-OrbitGuard) without hitting the next one
